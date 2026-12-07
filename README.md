@@ -13,9 +13,9 @@
 | Подход | Организация работы | Материалы |
 | --- | --- | --- |
 | E0 — самостоятельная работа | Без генеративного ИИ; литературные ориентиры, без собственного контрольного запуска | [Описание данных](data/README.md) |
-| E1 — диалоговый режим | Исследователь управляет последовательностью запросов к БЯМ | [Промпты](prompts/conversational_llm/README.md) · [Рукопись](results/conversational_llm/manuscript.docx) |
-| E2 — один автономный агент | Codex, без субагентов и делегирования | [Настройка](prompts/single_agent/01_setup.md) · [Запуск](prompts/single_agent/02_execution.md) · [Рукопись](results/single_agent/manuscript.docx) |
-| E3 — мультиагентная система | Codex Subagents с отдельными контекстами и распределением ролей | [Настройка](prompts/multi_agent/01_setup.md) · [Запуск](prompts/multi_agent/02_execution.md) · [Рукопись](results/multi_agent/manuscript.docx) |
+| E1 — диалоговый режим | Исследователь управляет последовательностью запросов к БЯМ | [Промпты](prompts/conversational_llm/README.md) · (results/conversational_llm/manuscript.docx) |
+| E2 — один автономный агент | Codex, без субагентов и делегирования | [Настройка](prompts/single_agent/01_setup.md) · [Запуск](prompts/single_agent/02_execution.md) · (results/single_agent/manuscript.docx) |
+| E3 — мультиагентная система | Codex Subagents с отдельными контекстами и распределением ролей | [Настройка](prompts/multi_agent/01_setup.md) · [Запуск](prompts/multi_agent/02_execution.md) · (results/multi_agent/manuscript.docx) |
 
 ## 2. Prompts / Текстовые инструкции
 
